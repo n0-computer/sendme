@@ -45,7 +45,7 @@ irpc = "0.17.0"
 libc = { version = "0.2.174", optional = true }
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_System_Console"], optional = true }
+windows-sys = { version = "0.101", features = ["Win32_System_Console"], optional = true }
 
 [dev-dependencies]
 duct = "1.1"

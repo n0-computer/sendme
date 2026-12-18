@@ -14,6 +14,8 @@ directories over the internet.
 
 It is also useful as a standalone tool for quick copy jobs.
 
+For an overview, see the [sendme website].
+
 Iroh will take care of hole punching and NAT traversal whenever possible,
 and fall back to a relay if hole punching does not succeed.
 
@@ -81,3 +83,5 @@ at your option.
 ## Contribution
 
 Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in this project by you, as defined in the Apache-2.0 license, shall be dual licensed as above, without any additional terms or conditions.
+
+[sendme website]: https://www.iroh.computer/sendme
